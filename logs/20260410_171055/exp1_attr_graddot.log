@@ -1,0 +1,20 @@
+warning: `VIRTUAL_ENV=/usr` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+
+============================================================
+Running: graddot
+============================================================
+Loaded model from epoch 7 (test acc 0.847)
+
+── NOISY (50 test samples) ──
+Scores shape: torch.Size([50, 37200])  mean_abs=5.6370
+
+── SPARSE (50 test samples) ──
+Scores shape: torch.Size([50, 37200])  mean_abs=3.8227
+
+── CLEAN (50 test samples) ──
+Scores shape: torch.Size([50, 37200])  mean_abs=3.2859
+
+── OOD (50 test samples) ──
+Scores shape: torch.Size([50, 37200])  mean_abs=7.1622
+
+Saved → /home/weckbecker/coding/DA4uncertainty/results/exp1_fmnist/attributions_graddot.pt

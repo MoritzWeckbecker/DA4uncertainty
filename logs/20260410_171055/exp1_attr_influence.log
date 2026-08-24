@@ -1,0 +1,39 @@
+warning: `VIRTUAL_ENV=/usr` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/score/pairwise.py:206: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+
+============================================================
+Running: influence
+============================================================
+Loaded model from epoch 7 (test acc 0.847)
+Fitting K-FAC factors (once)…
+
+── NOISY (50 test samples) ──
+Computing pairwise scores (query gradient) [0/1]   0%|           [time left: ?, time spent: 00:00]
+Computing pairwise scores (training gradient) [0/10]   0%|           [time left: ?, time spent: 00:00][A
+Computing pairwise scores (training gradient) [6/10]  60%|██████     [time left: 00:00, time spent: 00:00][AComputing pairwise scores (training gradient) [10/10] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Scores shape: torch.Size([50, 37200])  mean_abs=534.1287
+
+── SPARSE (50 test samples) ──
+Computing pairwise scores (query gradient) [0/1]   0%|           [time left: ?, time spent: 00:00]
+Computing pairwise scores (training gradient) [0/10]   0%|           [time left: ?, time spent: 00:00][A
+Computing pairwise scores (training gradient) [6/10]  60%|██████     [time left: 00:00, time spent: 00:00][AComputing pairwise scores (training gradient) [10/10] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Scores shape: torch.Size([50, 37200])  mean_abs=437.0821
+
+── CLEAN (50 test samples) ──
+Computing pairwise scores (query gradient) [0/1]   0%|           [time left: ?, time spent: 00:00]
+Computing pairwise scores (training gradient) [0/10]   0%|           [time left: ?, time spent: 00:00][A
+Computing pairwise scores (training gradient) [6/10]  60%|██████     [time left: 00:00, time spent: 00:00][AComputing pairwise scores (training gradient) [10/10] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Scores shape: torch.Size([50, 37200])  mean_abs=296.1197
+
+── OOD (50 test samples) ──
+Computing pairwise scores (query gradient) [0/1]   0%|           [time left: ?, time spent: 00:00]
+Computing pairwise scores (training gradient) [0/10]   0%|           [time left: ?, time spent: 00:00][A
+Computing pairwise scores (training gradient) [6/10]  60%|██████     [time left: 00:00, time spent: 00:00][AComputing pairwise scores (training gradient) [10/10] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Scores shape: torch.Size([50, 37200])  mean_abs=681.5562
+
+Saved → /home/weckbecker/coding/DA4uncertainty/results/exp1_fmnist/attributions_influence.pt

@@ -1,0 +1,6 @@
+warning: `VIRTUAL_ENV=/usr` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+Computing ensemble uncertainty…
+Saved → /home/weckbecker/coding/DA4uncertainty/results/exp0_two_moons/uncertainty_ensemble.png
+Computing MC Dropout uncertainty…
+Saved → /home/weckbecker/coding/DA4uncertainty/results/exp0_two_moons/uncertainty_mc_dropout.png
+Uncertainty estimation complete.

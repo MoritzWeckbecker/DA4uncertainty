@@ -1,0 +1,27 @@
+[10:13:25] ======================================================
+[10:13:25] DA4Uncertainty — full pipeline
+[10:13:25] GPU: NVIDIA GeForce RTX 5090
+NVIDIA GeForce RTX 5090
+[10:13:25] ======================================================
+[10:13:25] 
+[10:13:25] ─── Experiment 0: Two Moons ───
+[10:13:25] ▶ START: exp0_train
+[10:13:44] ✓ DONE:  exp0_train
+[10:13:44] ▶ START: exp0_uncertainty
+[10:13:47] ✓ DONE:  exp0_uncertainty
+[10:13:47] ▶ START: exp0_attr_graddot
+[10:13:57] ✓ DONE:  exp0_attr_graddot
+[10:13:57] ▶ START: exp0_attr_dualxda
+[10:14:01] ✓ DONE:  exp0_attr_dualxda
+[10:14:01] ▶ START: exp0_attr_influence
+[10:19:54] ✓ DONE:  exp0_attr_influence
+[10:19:54] ▶ START: exp0_evaluate
+[10:19:56] ✓ DONE:  exp0_evaluate
+[10:19:56] 
+[10:19:56] ─── Experiment 1 ablation: Fashion-MNIST ───
+[10:19:56] ▶ START: ablation_fmnist
+[10:32:03] ✓ DONE:  ablation_fmnist
+[10:32:03] 
+[10:32:03] ======================================================
+[10:32:03] All steps complete. Results in results/
+[10:32:03] ======================================================

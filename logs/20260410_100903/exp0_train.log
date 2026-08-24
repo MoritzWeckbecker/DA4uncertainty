@@ -1,0 +1,13 @@
+warning: `VIRTUAL_ENV=/usr` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+Training 10 ensemble members…
+  [1/10] saved → /home/weckbecker/coding/DA4uncertainty/results/exp0_two_moons/checkpoints/model_0.pt
+  [2/10] saved → /home/weckbecker/coding/DA4uncertainty/results/exp0_two_moons/checkpoints/model_1.pt
+  [3/10] saved → /home/weckbecker/coding/DA4uncertainty/results/exp0_two_moons/checkpoints/model_2.pt
+  [4/10] saved → /home/weckbecker/coding/DA4uncertainty/results/exp0_two_moons/checkpoints/model_3.pt
+  [5/10] saved → /home/weckbecker/coding/DA4uncertainty/results/exp0_two_moons/checkpoints/model_4.pt
+  [6/10] saved → /home/weckbecker/coding/DA4uncertainty/results/exp0_two_moons/checkpoints/model_5.pt
+  [7/10] saved → /home/weckbecker/coding/DA4uncertainty/results/exp0_two_moons/checkpoints/model_6.pt
+  [8/10] saved → /home/weckbecker/coding/DA4uncertainty/results/exp0_two_moons/checkpoints/model_7.pt
+  [9/10] saved → /home/weckbecker/coding/DA4uncertainty/results/exp0_two_moons/checkpoints/model_8.pt
+  [10/10] saved → /home/weckbecker/coding/DA4uncertainty/results/exp0_two_moons/checkpoints/model_9.pt
+Done.

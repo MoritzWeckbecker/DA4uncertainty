@@ -1,0 +1,39 @@
+warning: `VIRTUAL_ENV=/usr` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+Total samples : 37200
+  clean : 12000
+  noisy : 24000
+  sparse:  1200
+  OOD classes [8, 9] excluded from training
+Parameters: 535,818
+Epoch   1/30 | loss 1.2035 | train acc 0.655 | test acc 0.768 *
+Epoch   2/30 | loss 1.0926 | train acc 0.697 | test acc 0.776 *
+Epoch   3/30 | loss 1.0662 | train acc 0.707 | test acc 0.821 *
+Epoch   4/30 | loss 1.0493 | train acc 0.713 | test acc 0.806
+Epoch   5/30 | loss 1.0319 | train acc 0.719 | test acc 0.811
+Epoch   6/30 | loss 1.0138 | train acc 0.724 | test acc 0.818
+Epoch   7/30 | loss 1.0026 | train acc 0.728 | test acc 0.847 *
+Epoch   8/30 | loss 0.9946 | train acc 0.728 | test acc 0.832
+Epoch   9/30 | loss 0.9732 | train acc 0.737 | test acc 0.830
+Epoch  10/30 | loss 0.9591 | train acc 0.740 | test acc 0.833
+Epoch  11/30 | loss 0.9461 | train acc 0.745 | test acc 0.833
+Epoch  12/30 | loss 0.9301 | train acc 0.747 | test acc 0.813
+Epoch  13/30 | loss 0.9114 | train acc 0.754 | test acc 0.845
+Epoch  14/30 | loss 0.8948 | train acc 0.758 | test acc 0.827
+Epoch  15/30 | loss 0.8757 | train acc 0.762 | test acc 0.837
+Epoch  16/30 | loss 0.8583 | train acc 0.767 | test acc 0.847
+Epoch  17/30 | loss 0.8439 | train acc 0.771 | test acc 0.842
+Epoch  18/30 | loss 0.8224 | train acc 0.775 | test acc 0.827
+Epoch  19/30 | loss 0.8026 | train acc 0.782 | test acc 0.836
+Epoch  20/30 | loss 0.7853 | train acc 0.785 | test acc 0.836
+Epoch  21/30 | loss 0.7671 | train acc 0.790 | test acc 0.835
+Epoch  22/30 | loss 0.7481 | train acc 0.795 | test acc 0.840
+Epoch  23/30 | loss 0.7344 | train acc 0.798 | test acc 0.829
+Epoch  24/30 | loss 0.7209 | train acc 0.801 | test acc 0.834
+Epoch  25/30 | loss 0.7089 | train acc 0.803 | test acc 0.832
+Epoch  26/30 | loss 0.6993 | train acc 0.807 | test acc 0.837
+Epoch  27/30 | loss 0.6921 | train acc 0.808 | test acc 0.838
+Epoch  28/30 | loss 0.6864 | train acc 0.809 | test acc 0.839
+Epoch  29/30 | loss 0.6828 | train acc 0.810 | test acc 0.838
+Epoch  30/30 | loss 0.6806 | train acc 0.811 | test acc 0.838
+
+Best test acc: 0.847  →  saved to /home/weckbecker/coding/DA4uncertainty/results/exp1_fmnist/model.pt

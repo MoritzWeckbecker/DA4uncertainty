@@ -1,0 +1,51 @@
+warning: `VIRTUAL_ENV=/usr` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+
+==================================================
+Running: dualxda
+==================================================
+  DualXDA: 0/22500
+  DualXDA: 500/22500
+  DualXDA: 1000/22500
+  DualXDA: 1500/22500
+  DualXDA: 2000/22500
+  DualXDA: 2500/22500
+  DualXDA: 3000/22500
+  DualXDA: 3500/22500
+  DualXDA: 4000/22500
+  DualXDA: 4500/22500
+  DualXDA: 5000/22500
+  DualXDA: 5500/22500
+  DualXDA: 6000/22500
+  DualXDA: 6500/22500
+  DualXDA: 7000/22500
+  DualXDA: 7500/22500
+  DualXDA: 8000/22500
+  DualXDA: 8500/22500
+  DualXDA: 9000/22500
+  DualXDA: 9500/22500
+  DualXDA: 10000/22500
+  DualXDA: 10500/22500
+  DualXDA: 11000/22500
+  DualXDA: 11500/22500
+  DualXDA: 12000/22500
+  DualXDA: 12500/22500
+  DualXDA: 13000/22500
+  DualXDA: 13500/22500
+  DualXDA: 14000/22500
+  DualXDA: 14500/22500
+  DualXDA: 15000/22500
+  DualXDA: 15500/22500
+  DualXDA: 16000/22500
+  DualXDA: 16500/22500
+  DualXDA: 17000/22500
+  DualXDA: 17500/22500
+  DualXDA: 18000/22500
+  DualXDA: 18500/22500
+  DualXDA: 19000/22500
+  DualXDA: 19500/22500
+  DualXDA: 20000/22500
+  DualXDA: 20500/22500
+  DualXDA: 21000/22500
+  DualXDA: 21500/22500
+  DualXDA: 22000/22500
+Saved → /home/weckbecker/coding/DA4uncertainty/results/exp0_two_moons/attribution_maps_dualxda.png

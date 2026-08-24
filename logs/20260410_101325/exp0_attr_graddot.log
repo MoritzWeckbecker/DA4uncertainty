@@ -1,0 +1,51 @@
+warning: `VIRTUAL_ENV=/usr` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+
+==================================================
+Running: graddot
+==================================================
+  GradDot: 0/22500
+  GradDot: 500/22500
+  GradDot: 1000/22500
+  GradDot: 1500/22500
+  GradDot: 2000/22500
+  GradDot: 2500/22500
+  GradDot: 3000/22500
+  GradDot: 3500/22500
+  GradDot: 4000/22500
+  GradDot: 4500/22500
+  GradDot: 5000/22500
+  GradDot: 5500/22500
+  GradDot: 6000/22500
+  GradDot: 6500/22500
+  GradDot: 7000/22500
+  GradDot: 7500/22500
+  GradDot: 8000/22500
+  GradDot: 8500/22500
+  GradDot: 9000/22500
+  GradDot: 9500/22500
+  GradDot: 10000/22500
+  GradDot: 10500/22500
+  GradDot: 11000/22500
+  GradDot: 11500/22500
+  GradDot: 12000/22500
+  GradDot: 12500/22500
+  GradDot: 13000/22500
+  GradDot: 13500/22500
+  GradDot: 14000/22500
+  GradDot: 14500/22500
+  GradDot: 15000/22500
+  GradDot: 15500/22500
+  GradDot: 16000/22500
+  GradDot: 16500/22500
+  GradDot: 17000/22500
+  GradDot: 17500/22500
+  GradDot: 18000/22500
+  GradDot: 18500/22500
+  GradDot: 19000/22500
+  GradDot: 19500/22500
+  GradDot: 20000/22500
+  GradDot: 20500/22500
+  GradDot: 21000/22500
+  GradDot: 21500/22500
+  GradDot: 22000/22500
+Saved → /home/weckbecker/coding/DA4uncertainty/results/exp0_two_moons/attribution_maps_graddot.png

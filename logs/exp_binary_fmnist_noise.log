@@ -1,0 +1,488 @@
+warning: `VIRTUAL_ENV=/usr` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+
+============================================================
+Getting fixed test samples for fmnist…
+  Saved fixed test samples → /home/weckbecker/coding/DA4uncertainty/results/exp_binary/fmnist/fixed_test_samples.pt  (600 total)
+  Test set: torch.Size([600, 1, 28, 28])  binary labels: [0, 1]
+
+============================================================
+Dataset=fmnist  sweep=noise  noise_rate=0.00
+============================================================
+Total samples: 18000
+  Sub-class A (orig 0):  3000
+  Sub-class B (orig 1):  3000 (noisy labels)
+  Sub-class C (orig 2):  3000
+  Sub-class D (orig 3):  3000
+  Sub-class E (orig 4):  3000 (noisy labels)
+  Sub-class F (orig 5):  3000
+
+Training fmnist model…
+    epoch   1/30  acc=0.911 *
+    epoch   2/30  acc=0.910
+    epoch   3/30  acc=0.928 *
+    epoch   4/30  acc=0.926
+    epoch   5/30  acc=0.933 *
+    epoch   6/30  acc=0.928
+    epoch   7/30  acc=0.931
+    epoch   8/30  acc=0.932
+    epoch   9/30  acc=0.929
+    epoch  10/30  acc=0.935 *
+    epoch  11/30  acc=0.939 *
+    epoch  12/30  acc=0.939 *
+    epoch  13/30  acc=0.934
+    epoch  14/30  acc=0.932
+    epoch  15/30  acc=0.938
+    epoch  16/30  acc=0.934
+    epoch  17/30  acc=0.936
+    epoch  18/30  acc=0.939 *
+    epoch  19/30  acc=0.940 *
+    epoch  20/30  acc=0.935
+    epoch  21/30  acc=0.940
+    epoch  22/30  acc=0.940 *
+    epoch  23/30  acc=0.940 *
+    epoch  24/30  acc=0.942 *
+    epoch  25/30  acc=0.941
+    epoch  26/30  acc=0.941
+    epoch  27/30  acc=0.940
+    epoch  28/30  acc=0.941
+    epoch  29/30  acc=0.940
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/factor/covariance.py:200: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+    epoch  30/30  acc=0.941
+  Best test acc: 0.9422
+  logits saved  shape=torch.Size([600, 2])
+
+  [GRADDOT] N_train=18000  N_test=600
+    scores torch.Size([600, 18000])  self_scores torch.Size([600])
+
+  [GRADCOS] N_train=18000  N_test=600
+    scores torch.Size([600, 18000])  self_scores torch.Size([600])
+
+  [INFLUENCE] N_train=18000  N_test=600
+Fitting covariance matrices [0/71]   0%|           [time left: ?, time spent: 00:00]Fitting covariance matrices [71/71] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Performing Eigendecomposition [0/3]   0%|           [time left: ?, time spent: 00:00]Performing Eigendecomposition [1/3]  33%|███▎       [time left: 00:00, time spent: 00:00]Performing Eigendecomposition [3/3] 100%|██████████ [time left: 00:00, time spent: 00:00]
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/factor/eigen.py:398: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+Fitting Lambda matrices [0/71]   0%|           [time left: ?, time spent: 00:00]Fitting Lambda matrices [10/71]  14%|█▍         [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [23/71]  32%|███▏       [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [35/71]  49%|████▉      [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [47/71]  66%|██████▌    [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [59/71]  83%|████████▎  [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [71/71] 100%|██████████ [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [71/71] 100%|██████████ [time left: 00:00, time spent: 00:00]
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/score/pairwise.py:206: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+Computing pairwise scores (query gradient) [0/1]   0%|           [time left: ?, time spent: 00:00]
+Computing pairwise scores (training gradient) [0/5]   0%|           [time left: ?, time spent: 00:00][A
+Computing pairwise scores (training gradient) [1/5]  20%|██         [time left: 00:00, time spent: 00:00][A
+Computing pairwise scores (training gradient) [3/5]  60%|██████     [time left: 00:00, time spent: 00:00][A
+Computing pairwise scores (training gradient) [5/5] 100%|██████████ [time left: 00:00, time spent: 00:00][AComputing pairwise scores (training gradient) [5/5] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/score/self.py:205: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+Computing self-influence scores [0/3]   0%|           [time left: ?, time spent: 00:00]Computing self-influence scores [3/3] 100%|██████████ [time left: 00:00, time spent: 00:00]
+    scores torch.Size([600, 18000])  self_scores torch.Size([600])
+
+  [DUALXDA] N_train=18000  N_test=600
+  0%|          | 0/563 [00:00<?, ?it/s] 83%|████████▎ | 468/563 [00:00<00:00, 4679.38it/s]100%|██████████| 563/563 [00:00<00:00, 4677.36it/s]
+Training via sklearn.LinearSVC(multi_class='crammer_singer')
+SVM training finished
+    scores torch.Size([600, 18000])  (no self-attr for dualxda)
+
+  → Level complete: /home/weckbecker/coding/DA4uncertainty/results/exp_binary/fmnist/noise_sweep/level_0.00
+
+============================================================
+Dataset=fmnist  sweep=noise  noise_rate=0.10
+============================================================
+Total samples: 18000
+  Sub-class A (orig 0):  3000
+  Sub-class B (orig 1):  3000 (noisy labels)
+  Sub-class C (orig 2):  3000
+  Sub-class D (orig 3):  3000
+  Sub-class E (orig 4):  3000 (noisy labels)
+  Sub-class F (orig 5):  3000
+
+Training fmnist model…
+    epoch   1/30  acc=0.911 *
+    epoch   2/30  acc=0.912 *
+    epoch   3/30  acc=0.929 *
+    epoch   4/30  acc=0.927
+    epoch   5/30  acc=0.930 *
+    epoch   6/30  acc=0.925
+    epoch   7/30  acc=0.916
+    epoch   8/30  acc=0.934 *
+    epoch   9/30  acc=0.931
+    epoch  10/30  acc=0.930
+    epoch  11/30  acc=0.932
+    epoch  12/30  acc=0.931
+    epoch  13/30  acc=0.936 *
+    epoch  14/30  acc=0.933
+    epoch  15/30  acc=0.937 *
+    epoch  16/30  acc=0.932
+    epoch  17/30  acc=0.936
+    epoch  18/30  acc=0.933
+    epoch  19/30  acc=0.934
+    epoch  20/30  acc=0.931
+    epoch  21/30  acc=0.934
+    epoch  22/30  acc=0.933
+    epoch  23/30  acc=0.933
+    epoch  24/30  acc=0.933
+    epoch  25/30  acc=0.934
+    epoch  26/30  acc=0.935
+    epoch  27/30  acc=0.933
+    epoch  28/30  acc=0.934
+    epoch  29/30  acc=0.934
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/factor/covariance.py:200: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+    epoch  30/30  acc=0.933
+  Best test acc: 0.9368
+  logits saved  shape=torch.Size([600, 2])
+
+  [GRADDOT] N_train=18000  N_test=600
+    scores torch.Size([600, 18000])  self_scores torch.Size([600])
+
+  [GRADCOS] N_train=18000  N_test=600
+    scores torch.Size([600, 18000])  self_scores torch.Size([600])
+
+  [INFLUENCE] N_train=18000  N_test=600
+Fitting covariance matrices [0/71]   0%|           [time left: ?, time spent: 00:00]Fitting covariance matrices [71/71] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Performing Eigendecomposition [0/3]   0%|           [time left: ?, time spent: 00:00]Performing Eigendecomposition [3/3] 100%|██████████ [time left: 00:00, time spent: 00:00]
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/factor/eigen.py:398: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+Fitting Lambda matrices [0/71]   0%|           [time left: ?, time spent: 00:00]Fitting Lambda matrices [13/71]  18%|█▊         [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [26/71]  37%|███▋       [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [39/71]  55%|█████▍     [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [51/71]  72%|███████▏   [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [63/71]  89%|████████▊  [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [71/71] 100%|██████████ [time left: 00:00, time spent: 00:00]
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/score/pairwise.py:206: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+Computing pairwise scores (query gradient) [0/1]   0%|           [time left: ?, time spent: 00:00]
+Computing pairwise scores (training gradient) [0/5]   0%|           [time left: ?, time spent: 00:00][A
+Computing pairwise scores (training gradient) [1/5]  20%|██         [time left: 00:00, time spent: 00:00][A
+Computing pairwise scores (training gradient) [3/5]  60%|██████     [time left: 00:00, time spent: 00:00][A
+Computing pairwise scores (training gradient) [5/5] 100%|██████████ [time left: 00:00, time spent: 00:00][AComputing pairwise scores (training gradient) [5/5] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/score/self.py:205: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+Computing self-influence scores [0/3]   0%|           [time left: ?, time spent: 00:00]Computing self-influence scores [3/3] 100%|██████████ [time left: 00:00, time spent: 00:00]
+    scores torch.Size([600, 18000])  self_scores torch.Size([600])
+
+  [DUALXDA] N_train=18000  N_test=600
+  0%|          | 0/563 [00:00<?, ?it/s] 83%|████████▎ | 467/563 [00:00<00:00, 4667.87it/s]100%|██████████| 563/563 [00:00<00:00, 4662.67it/s]
+Training via sklearn.LinearSVC(multi_class='crammer_singer')
+SVM training finished
+    scores torch.Size([600, 18000])  (no self-attr for dualxda)
+
+  → Level complete: /home/weckbecker/coding/DA4uncertainty/results/exp_binary/fmnist/noise_sweep/level_0.10
+
+============================================================
+Dataset=fmnist  sweep=noise  noise_rate=0.20
+============================================================
+Total samples: 18000
+  Sub-class A (orig 0):  3000
+  Sub-class B (orig 1):  3000 (noisy labels)
+  Sub-class C (orig 2):  3000
+  Sub-class D (orig 3):  3000
+  Sub-class E (orig 4):  3000 (noisy labels)
+  Sub-class F (orig 5):  3000
+
+Training fmnist model…
+    epoch   1/30  acc=0.913 *
+    epoch   2/30  acc=0.926 *
+    epoch   3/30  acc=0.928 *
+    epoch   4/30  acc=0.923
+    epoch   5/30  acc=0.926
+    epoch   6/30  acc=0.924
+    epoch   7/30  acc=0.931 *
+    epoch   8/30  acc=0.929
+    epoch   9/30  acc=0.916
+    epoch  10/30  acc=0.924
+    epoch  11/30  acc=0.926
+    epoch  12/30  acc=0.936 *
+    epoch  13/30  acc=0.930
+    epoch  14/30  acc=0.930
+    epoch  15/30  acc=0.928
+    epoch  16/30  acc=0.936 *
+    epoch  17/30  acc=0.930
+    epoch  18/30  acc=0.918
+    epoch  19/30  acc=0.932
+    epoch  20/30  acc=0.932
+    epoch  21/30  acc=0.933
+    epoch  22/30  acc=0.930
+    epoch  23/30  acc=0.932
+    epoch  24/30  acc=0.928
+    epoch  25/30  acc=0.933
+    epoch  26/30  acc=0.927
+    epoch  27/30  acc=0.930
+    epoch  28/30  acc=0.932
+    epoch  29/30  acc=0.931
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/factor/covariance.py:200: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+    epoch  30/30  acc=0.932
+  Best test acc: 0.9362
+  logits saved  shape=torch.Size([600, 2])
+
+  [GRADDOT] N_train=18000  N_test=600
+    scores torch.Size([600, 18000])  self_scores torch.Size([600])
+
+  [GRADCOS] N_train=18000  N_test=600
+    scores torch.Size([600, 18000])  self_scores torch.Size([600])
+
+  [INFLUENCE] N_train=18000  N_test=600
+Fitting covariance matrices [0/71]   0%|           [time left: ?, time spent: 00:00]Fitting covariance matrices [71/71] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Performing Eigendecomposition [0/3]   0%|           [time left: ?, time spent: 00:00]Performing Eigendecomposition [3/3] 100%|██████████ [time left: 00:00, time spent: 00:00]
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/factor/eigen.py:398: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+Fitting Lambda matrices [0/71]   0%|           [time left: ?, time spent: 00:00]Fitting Lambda matrices [13/71]  18%|█▊         [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [26/71]  37%|███▋       [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [39/71]  55%|█████▍     [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [51/71]  72%|███████▏   [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [63/71]  89%|████████▊  [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [71/71] 100%|██████████ [time left: 00:00, time spent: 00:00]
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/score/pairwise.py:206: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+Computing pairwise scores (query gradient) [0/1]   0%|           [time left: ?, time spent: 00:00]
+Computing pairwise scores (training gradient) [0/5]   0%|           [time left: ?, time spent: 00:00][A
+Computing pairwise scores (training gradient) [1/5]  20%|██         [time left: 00:00, time spent: 00:00][A
+Computing pairwise scores (training gradient) [3/5]  60%|██████     [time left: 00:00, time spent: 00:00][A
+Computing pairwise scores (training gradient) [5/5] 100%|██████████ [time left: 00:00, time spent: 00:00][AComputing pairwise scores (training gradient) [5/5] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/score/self.py:205: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+Computing self-influence scores [0/3]   0%|           [time left: ?, time spent: 00:00]Computing self-influence scores [3/3] 100%|██████████ [time left: 00:00, time spent: 00:00]
+    scores torch.Size([600, 18000])  self_scores torch.Size([600])
+
+  [DUALXDA] N_train=18000  N_test=600
+  0%|          | 0/563 [00:00<?, ?it/s] 83%|████████▎ | 470/563 [00:00<00:00, 4693.15it/s]100%|██████████| 563/563 [00:00<00:00, 4691.21it/s]
+Training via sklearn.LinearSVC(multi_class='crammer_singer')
+SVM training finished
+    scores torch.Size([600, 18000])  (no self-attr for dualxda)
+
+  → Level complete: /home/weckbecker/coding/DA4uncertainty/results/exp_binary/fmnist/noise_sweep/level_0.20
+
+============================================================
+Dataset=fmnist  sweep=noise  noise_rate=0.30
+============================================================
+Total samples: 18000
+  Sub-class A (orig 0):  3000
+  Sub-class B (orig 1):  3000 (noisy labels)
+  Sub-class C (orig 2):  3000
+  Sub-class D (orig 3):  3000
+  Sub-class E (orig 4):  3000 (noisy labels)
+  Sub-class F (orig 5):  3000
+
+Training fmnist model…
+    epoch   1/30  acc=0.836 *
+    epoch   2/30  acc=0.914 *
+    epoch   3/30  acc=0.895
+    epoch   4/30  acc=0.918 *
+    epoch   5/30  acc=0.914
+    epoch   6/30  acc=0.919 *
+    epoch   7/30  acc=0.927 *
+    epoch   8/30  acc=0.929 *
+    epoch   9/30  acc=0.922
+    epoch  10/30  acc=0.926
+    epoch  11/30  acc=0.899
+    epoch  12/30  acc=0.912
+    epoch  13/30  acc=0.918
+    epoch  14/30  acc=0.917
+    epoch  15/30  acc=0.925
+    epoch  16/30  acc=0.927
+    epoch  17/30  acc=0.918
+    epoch  18/30  acc=0.910
+    epoch  19/30  acc=0.928
+    epoch  20/30  acc=0.913
+    epoch  21/30  acc=0.920
+    epoch  22/30  acc=0.920
+    epoch  23/30  acc=0.918
+    epoch  24/30  acc=0.922
+    epoch  25/30  acc=0.917
+    epoch  26/30  acc=0.923
+    epoch  27/30  acc=0.913
+    epoch  28/30  acc=0.920
+    epoch  29/30  acc=0.922
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/factor/covariance.py:200: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+    epoch  30/30  acc=0.920
+  Best test acc: 0.9290
+  logits saved  shape=torch.Size([600, 2])
+
+  [GRADDOT] N_train=18000  N_test=600
+    scores torch.Size([600, 18000])  self_scores torch.Size([600])
+
+  [GRADCOS] N_train=18000  N_test=600
+    scores torch.Size([600, 18000])  self_scores torch.Size([600])
+
+  [INFLUENCE] N_train=18000  N_test=600
+Fitting covariance matrices [0/71]   0%|           [time left: ?, time spent: 00:00]Fitting covariance matrices [71/71] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Performing Eigendecomposition [0/3]   0%|           [time left: ?, time spent: 00:00]Performing Eigendecomposition [3/3] 100%|██████████ [time left: 00:00, time spent: 00:00]
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/factor/eigen.py:398: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+Fitting Lambda matrices [0/71]   0%|           [time left: ?, time spent: 00:00]Fitting Lambda matrices [13/71]  18%|█▊         [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [26/71]  37%|███▋       [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [38/71]  54%|█████▎     [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [50/71]  70%|███████    [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [62/71]  87%|████████▋  [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [71/71] 100%|██████████ [time left: 00:00, time spent: 00:00]
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/score/pairwise.py:206: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+Computing pairwise scores (query gradient) [0/1]   0%|           [time left: ?, time spent: 00:00]
+Computing pairwise scores (training gradient) [0/5]   0%|           [time left: ?, time spent: 00:00][A
+Computing pairwise scores (training gradient) [1/5]  20%|██         [time left: 00:00, time spent: 00:00][A
+Computing pairwise scores (training gradient) [3/5]  60%|██████     [time left: 00:00, time spent: 00:00][A
+Computing pairwise scores (training gradient) [5/5] 100%|██████████ [time left: 00:00, time spent: 00:00][AComputing pairwise scores (training gradient) [5/5] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/score/self.py:205: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+Computing self-influence scores [0/3]   0%|           [time left: ?, time spent: 00:00]Computing self-influence scores [3/3] 100%|██████████ [time left: 00:00, time spent: 00:00]
+    scores torch.Size([600, 18000])  self_scores torch.Size([600])
+
+  [DUALXDA] N_train=18000  N_test=600
+  0%|          | 0/563 [00:00<?, ?it/s] 84%|████████▍ | 474/563 [00:00<00:00, 4731.58it/s]100%|██████████| 563/563 [00:00<00:00, 4729.75it/s]
+Training via sklearn.LinearSVC(multi_class='crammer_singer')
+SVM training finished
+    scores torch.Size([600, 18000])  (no self-attr for dualxda)
+
+  → Level complete: /home/weckbecker/coding/DA4uncertainty/results/exp_binary/fmnist/noise_sweep/level_0.30
+
+============================================================
+Dataset=fmnist  sweep=noise  noise_rate=0.40
+============================================================
+Total samples: 18000
+  Sub-class A (orig 0):  3000
+  Sub-class B (orig 1):  3000 (noisy labels)
+  Sub-class C (orig 2):  3000
+  Sub-class D (orig 3):  3000
+  Sub-class E (orig 4):  3000 (noisy labels)
+  Sub-class F (orig 5):  3000
+
+Training fmnist model…
+    epoch   1/30  acc=0.803 *
+    epoch   2/30  acc=0.802
+    epoch   3/30  acc=0.882 *
+    epoch   4/30  acc=0.905 *
+    epoch   5/30  acc=0.907 *
+    epoch   6/30  acc=0.898
+    epoch   7/30  acc=0.909 *
+    epoch   8/30  acc=0.888
+    epoch   9/30  acc=0.905
+    epoch  10/30  acc=0.921 *
+    epoch  11/30  acc=0.912
+    epoch  12/30  acc=0.907
+    epoch  13/30  acc=0.882
+    epoch  14/30  acc=0.892
+    epoch  15/30  acc=0.910
+    epoch  16/30  acc=0.882
+    epoch  17/30  acc=0.891
+    epoch  18/30  acc=0.917
+    epoch  19/30  acc=0.892
+    epoch  20/30  acc=0.904
+    epoch  21/30  acc=0.902
+    epoch  22/30  acc=0.907
+    epoch  23/30  acc=0.905
+    epoch  24/30  acc=0.899
+    epoch  25/30  acc=0.883
+    epoch  26/30  acc=0.884
+    epoch  27/30  acc=0.881
+    epoch  28/30  acc=0.889
+    epoch  29/30  acc=0.886
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/factor/covariance.py:200: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+    epoch  30/30  acc=0.886
+  Best test acc: 0.9208
+  logits saved  shape=torch.Size([600, 2])
+
+  [GRADDOT] N_train=18000  N_test=600
+    scores torch.Size([600, 18000])  self_scores torch.Size([600])
+
+  [GRADCOS] N_train=18000  N_test=600
+    scores torch.Size([600, 18000])  self_scores torch.Size([600])
+
+  [INFLUENCE] N_train=18000  N_test=600
+Fitting covariance matrices [0/71]   0%|           [time left: ?, time spent: 00:00]Fitting covariance matrices [71/71] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Performing Eigendecomposition [0/3]   0%|           [time left: ?, time spent: 00:00]Performing Eigendecomposition [3/3] 100%|██████████ [time left: 00:00, time spent: 00:00]
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/factor/eigen.py:398: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+Fitting Lambda matrices [0/71]   0%|           [time left: ?, time spent: 00:00]Fitting Lambda matrices [13/71]  18%|█▊         [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [26/71]  37%|███▋       [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [39/71]  55%|█████▍     [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [52/71]  73%|███████▎   [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [65/71]  92%|█████████▏ [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [71/71] 100%|██████████ [time left: 00:00, time spent: 00:00]
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/score/pairwise.py:206: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+Computing pairwise scores (query gradient) [0/1]   0%|           [time left: ?, time spent: 00:00]
+Computing pairwise scores (training gradient) [0/5]   0%|           [time left: ?, time spent: 00:00][A
+Computing pairwise scores (training gradient) [1/5]  20%|██         [time left: 00:00, time spent: 00:00][A
+Computing pairwise scores (training gradient) [3/5]  60%|██████     [time left: 00:00, time spent: 00:00][A
+Computing pairwise scores (training gradient) [5/5] 100%|██████████ [time left: 00:00, time spent: 00:00][AComputing pairwise scores (training gradient) [5/5] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/score/self.py:205: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+Computing self-influence scores [0/3]   0%|           [time left: ?, time spent: 00:00]Computing self-influence scores [3/3] 100%|██████████ [time left: 00:00, time spent: 00:00]
+    scores torch.Size([600, 18000])  self_scores torch.Size([600])
+
+  [DUALXDA] N_train=18000  N_test=600
+  0%|          | 0/563 [00:00<?, ?it/s] 83%|████████▎ | 470/563 [00:00<00:00, 4692.21it/s]100%|██████████| 563/563 [00:00<00:00, 4697.37it/s]
+Training via sklearn.LinearSVC(multi_class='crammer_singer')
+SVM training finished
+    scores torch.Size([600, 18000])  (no self-attr for dualxda)
+
+  → Level complete: /home/weckbecker/coding/DA4uncertainty/results/exp_binary/fmnist/noise_sweep/level_0.40
+
+============================================================
+Dataset=fmnist  sweep=noise  noise_rate=0.50
+============================================================
+Total samples: 18000
+  Sub-class A (orig 0):  3000
+  Sub-class B (orig 1):  3000 (noisy labels)
+  Sub-class C (orig 2):  3000
+  Sub-class D (orig 3):  3000
+  Sub-class E (orig 4):  3000 (noisy labels)
+  Sub-class F (orig 5):  3000
+
+Training fmnist model…
+    epoch   1/30  acc=0.756 *
+    epoch   2/30  acc=0.804 *
+    epoch   3/30  acc=0.800
+    epoch   4/30  acc=0.718
+    epoch   5/30  acc=0.770
+    epoch   6/30  acc=0.759
+    epoch   7/30  acc=0.701
+    epoch   8/30  acc=0.776
+    epoch   9/30  acc=0.811 *
+    epoch  10/30  acc=0.835 *
+    epoch  11/30  acc=0.743
+    epoch  12/30  acc=0.781
+    epoch  13/30  acc=0.828
+    epoch  14/30  acc=0.736
+    epoch  15/30  acc=0.846 *
+    epoch  16/30  acc=0.733
+    epoch  17/30  acc=0.788
+    epoch  18/30  acc=0.823
+    epoch  19/30  acc=0.814
+    epoch  20/30  acc=0.788
+    epoch  21/30  acc=0.811
+    epoch  22/30  acc=0.797
+    epoch  23/30  acc=0.789
+    epoch  24/30  acc=0.806
+    epoch  25/30  acc=0.806
+    epoch  26/30  acc=0.795
+    epoch  27/30  acc=0.784
+    epoch  28/30  acc=0.788
+    epoch  29/30  acc=0.784
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/factor/covariance.py:200: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+    epoch  30/30  acc=0.789
+  Best test acc: 0.8460
+  logits saved  shape=torch.Size([600, 2])
+
+  [GRADDOT] N_train=18000  N_test=600
+    scores torch.Size([600, 18000])  self_scores torch.Size([600])
+
+  [GRADCOS] N_train=18000  N_test=600
+    scores torch.Size([600, 18000])  self_scores torch.Size([600])
+
+  [INFLUENCE] N_train=18000  N_test=600
+Fitting covariance matrices [0/71]   0%|           [time left: ?, time spent: 00:00]Fitting covariance matrices [71/71] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Performing Eigendecomposition [0/3]   0%|           [time left: ?, time spent: 00:00]Performing Eigendecomposition [3/3] 100%|██████████ [time left: 00:00, time spent: 00:00]
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/factor/eigen.py:398: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+Fitting Lambda matrices [0/71]   0%|           [time left: ?, time spent: 00:00]Fitting Lambda matrices [13/71]  18%|█▊         [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [26/71]  37%|███▋       [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [39/71]  55%|█████▍     [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [52/71]  73%|███████▎   [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [65/71]  92%|█████████▏ [time left: 00:00, time spent: 00:00]Fitting Lambda matrices [71/71] 100%|██████████ [time left: 00:00, time spent: 00:00]
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/score/pairwise.py:206: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+Computing pairwise scores (query gradient) [0/1]   0%|           [time left: ?, time spent: 00:00]
+Computing pairwise scores (training gradient) [0/5]   0%|           [time left: ?, time spent: 00:00][A
+Computing pairwise scores (training gradient) [1/5]  20%|██         [time left: 00:00, time spent: 00:00][A
+Computing pairwise scores (training gradient) [3/5]  60%|██████     [time left: 00:00, time spent: 00:00][A
+Computing pairwise scores (training gradient) [5/5] 100%|██████████ [time left: 00:00, time spent: 00:00][AComputing pairwise scores (training gradient) [5/5] 100%|██████████ [time left: 00:00, time spent: 00:00]
+Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]Computing pairwise scores (query gradient) [1/1] 100%|██████████ [time left: 00:00, time spent: 00:00]
+/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/kronfluence/score/self.py:205: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler(init_scale=factor_args.amp_scale, enabled=enable_grad_scaler)
+Computing self-influence scores [0/3]   0%|           [time left: ?, time spent: 00:00]Computing self-influence scores [3/3] 100%|██████████ [time left: 00:00, time spent: 00:00]
+    scores torch.Size([600, 18000])  self_scores torch.Size([600])
+
+  [DUALXDA] N_train=18000  N_test=600
+  0%|          | 0/563 [00:00<?, ?it/s] 83%|████████▎ | 470/563 [00:00<00:00, 4692.56it/s]100%|██████████| 563/563 [00:00<00:00, 4699.59it/s]
+Training via sklearn.LinearSVC(multi_class='crammer_singer')
+SVM training finished
+    scores torch.Size([600, 18000])  (no self-attr for dualxda)
+
+  → Level complete: /home/weckbecker/coding/DA4uncertainty/results/exp_binary/fmnist/noise_sweep/level_0.50
+
+Finished fmnist noise sweep  →  /home/weckbecker/coding/DA4uncertainty/results/exp_binary/fmnist/noise_sweep

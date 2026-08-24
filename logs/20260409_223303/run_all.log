@@ -1,0 +1,12 @@
+[22:33:03] ======================================================
+[22:33:03] DA4Uncertainty — full pipeline
+[22:33:03] GPU: NVIDIA GeForce RTX 5090
+NVIDIA GeForce RTX 5090
+[22:33:03] ======================================================
+[22:33:03] 
+[22:33:03] ─── Experiment 0: Two Moons ───
+[22:33:03] ▶ START: exp0_train
+[22:33:23] ✓ DONE:  exp0_train
+[22:33:23] ▶ START: exp0_uncertainty
+[22:33:26] ✓ DONE:  exp0_uncertainty
+[22:33:26] ▶ START: exp0_attr_graddot

@@ -1,0 +1,31 @@
+warning: `VIRTUAL_ENV=/usr` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+
+Zone sizes:  in_dist=18455  patch=1320  ood=2725
+
+── Baseline (ensemble) zone means ──
+  aleatoric     in_dist=0.0459  patch=0.1831  ood=0.0664
+  epistemic     in_dist=0.0041  patch=0.0121  ood=0.0259
+  nn_dist       in_dist=0.1352  patch=0.1518  ood=0.6718
+
+── Attribution metrics by zone ──
+  Three-way prediction:
+    aleatoric (in_dist boundary)  → moderate mean_abs,  high entropy
+    epistemic sparse (patch)      → HIGH   mean_abs,    low  entropy
+    epistemic OOD                 → LOW    mean_abs,    high entropy
+
+Method       metric        in_dist      patch        ood     ρ↔epi    ρ↔ale     ρ↔nn
+─────────────────────────────────────────────────────────────────────────────────────
+graddot      entropy        3.6924     4.0147     3.2986     0.390    0.359    0.064
+             mean_abs       0.0260     0.0906     0.0289     0.955    0.988   -0.122
+
+gradcos      entropy        7.0065     7.1384     7.0208     0.841    0.869   -0.090
+             mean_abs       0.2740     0.3368     0.1948     0.484    0.587   -0.650
+
+influence    entropy        4.9550     5.0337     4.0053    -0.369   -0.339   -0.291
+             mean_abs       0.1145     0.4386     0.3259     0.961    0.989   -0.098
+
+dualxda      entropy        3.1251     3.1384     3.1250     0.488    0.469    0.006
+             mean_abs       0.0775     0.0589     0.1056    -0.621   -0.673    0.493
+
+Saved → /home/weckbecker/coding/DA4uncertainty/results/exp0_two_moons/ground_truth_zones.png
+Saved → /home/weckbecker/coding/DA4uncertainty/results/exp0_two_moons/attribution_zone_bars.png

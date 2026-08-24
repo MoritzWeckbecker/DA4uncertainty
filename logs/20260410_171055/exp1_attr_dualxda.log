@@ -1,0 +1,20 @@
+warning: `VIRTUAL_ENV=/usr` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+
+============================================================
+Running: dualxda
+============================================================
+Loaded model from epoch 7 (test acc 0.847)
+Training DualXDA SVM (once)…
+
+── NOISY (50 test samples) ──
+Traceback (most recent call last):
+  File "/home/weckbecker/coding/DA4uncertainty/experiments/exp1_fmnist/run_attribution.py", line 273, in <module>
+    run(m)
+    ~~~^^^
+  File "/home/weckbecker/coding/DA4uncertainty/experiments/exp1_fmnist/run_attribution.py", line 252, in run
+    s = explainer.attribute(x.to(DEVICE), xpl_targets=y.to(DEVICE)).cpu()
+        ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/dualxda/dualda.py", line 249, in attribute
+    total_xpl[:, self._active_indices] = xpl
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: The shape of the mask [49200] at index 0 does not match the shape of the indexed tensor [50, 37200] at index 1

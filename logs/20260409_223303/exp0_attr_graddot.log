@@ -1,0 +1,20 @@
+
+==================================================
+Running: graddot
+==================================================
+Traceback (most recent call last):
+  File "/home/weckbecker/coding/DA4uncertainty/experiments/exp0_two_moons/run_attribution.py", line 252, in <module>
+    run(m)
+    ~~~^^^
+  File "/home/weckbecker/coding/DA4uncertainty/experiments/exp0_two_moons/run_attribution.py", line 227, in run
+    model    = load_model(0)
+  File "/home/weckbecker/coding/DA4uncertainty/experiments/exp0_two_moons/run_attribution.py", line 37, in load_model
+    m.load_state_dict(torch.load(os.path.join(CKPT_DIR, f"model_{idx}.pt"), map_location=DEVICE))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/weckbecker/coding/DA4uncertainty/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py", line 2639, in load_state_dict
+    raise RuntimeError(
+    ...<3 lines>...
+    )
+RuntimeError: Error(s) in loading state_dict for MLP:
+	Missing key(s) in state_dict: "backbone.2.weight", "backbone.2.bias". 
+	Unexpected key(s) in state_dict: "backbone.3.weight", "backbone.3.bias". 

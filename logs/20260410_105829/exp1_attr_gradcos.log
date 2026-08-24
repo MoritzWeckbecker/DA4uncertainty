@@ -1,0 +1,17 @@
+warning: `VIRTUAL_ENV=/usr` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+
+============================================================
+Running: gradcos
+============================================================
+Loaded model from epoch 24 (test acc 0.859)
+
+── NOISY (50 test samples) ──
+Scores shape: torch.Size([50, 49200])  mean_abs=0.0527
+
+── SPARSE (50 test samples) ──
+Scores shape: torch.Size([50, 49200])  mean_abs=0.0397
+
+── CLEAN (50 test samples) ──
+Scores shape: torch.Size([50, 49200])  mean_abs=0.0563
+
+Saved → /home/weckbecker/coding/DA4uncertainty/results/exp1_fmnist/attributions_gradcos.pt
